@@ -10,17 +10,13 @@ binding = "AI"
 # 然后替换下面的 id 和 preview_id
 [[kv_namespaces]]
 binding = "CHAT_HISTORY"
-id = "d3e9fba55eda4831b4fb00b57a9e8170"
-preview_id = "d3e9fba55eda4831b4fb00b57a9e8170"
+id = "5fdf6996c1b148498f14452364d5d5b5"
+preview_id = "5fdf6996c1b148498f14452364d5d5b5"
 
 # 环境变量配置
 # 部署前请修改为安全的密码
 [vars]
-CHAT_PASSWORD = "admin123admin"
-
-
-
-
+CHAT_PASSWORD = "aZ)sP63gfD9x*8twdd"
 
 
 

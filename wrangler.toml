@@ -1,4 +1,4 @@
-name = "cf-ai-chat"
+name = "demo3"
 main = "src/worker.js"
 compatibility_date = "2025-08-25"
 
@@ -17,6 +17,7 @@ preview_id = "5fdf6996c1b148498f14452364d5d5b5"
 # 部署前请修改为安全的密码
 [vars]
 CHAT_PASSWORD = "aZ)sP63gfD9x*8twdd"
+
 
 
 
